@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-mint-300: #c2f5c5;
+  --color-mint-400: #b3f0b6;
+  --color-mint-500: #99E89D;
+  --color-mint-600: #7ad17e;
+  --color-mint-700: #5cb860;
+  --color-mint-800: #3e9e43;
+  --color-mint-900: #1a4d20;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 transition-colors duration-300 ease-in-out;
+  }
+}
+
+/* Markdown Styles for ChatBot */
+.markdown-body p {
+  @apply mb-2 last:mb-0;
+}
+.markdown-body ul {
+  @apply list-disc pl-5 mb-2;
+}
+.markdown-body ol {
+  @apply list-decimal pl-5 mb-2;
+}
+.markdown-body li {
+  @apply mb-1;
+}
+.markdown-body strong {
+  @apply font-semibold;
+}
+.markdown-body em {
+  @apply italic;
+}
+.markdown-body a {
+  @apply text-mint-600 dark:text-mint-400 underline hover:text-mint-700 dark:hover:text-mint-300;
+}
